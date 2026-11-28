@@ -1,8 +1,10 @@
 # 🦸‍♂️ Projeto HeroDex - Estudo de Vue.js e Vuetify
 
-Este é um projeto de estudo desenvolvido como parte do curso de **Desenvolvedor Front-End do SENAI Pernambuco**. O objetivo principal é aplicar de forma prática os conhecimentos adquiridos em Vue.js, o framework de componentes Vuetify e o consumo de APIs REST.
+*Autores: Gustavo Feliciano da Silva Britto e Ana Beatriz Ribeiro*
 
-O projeto, chamado "HeroDex", consiste em uma aplicação simples que consome uma API de super-heróis, exibe uma lista deles e permite ao usuário visualizar detalhes e participar de uma advinhação de resultado de batalha baseada nos atributos de poder de dois heróis aleatórios.
+Este é um projeto de estudo desenvolvido na **Universidade Católica de Pernambuco (UNICAP)**, na disciplina de Engenharia de Software. O objetivo principal é aplicar de forma prática os conhecimentos adquiridos em Vue.js, o framework de componentes Vuetify e o consumo de APIs REST.
+
+O projeto, chamado "HeroDex", consiste em uma aplicação simples que consome um catálogo JSON com os **personagens autorais do Multiverso Nordex** (universo ficcional criado pelos autores, sob o selo "Nordex Studios"), exibe a lista desses personagens e permite ao usuário visualizar detalhes e participar de uma adivinhação de resultado de batalha baseada nos atributos de poder de dois personagens aleatórios.
 
 Na página principal, é possível buscar personagens pelo nome usando o campo de busca. A lista é filtrada conforme o texto é digitado, sem diferenciar letras maiúsculas de minúsculas, e uma mensagem é exibida quando não há heróis correspondentes.
 
@@ -35,9 +37,11 @@ O foco principal foi entender e aplicar os conceitos fundamentais do desenvolvim
 
 ## 🌐 API Consultada
 
-Para obter os dados dos heróis, utilizei a **Akabab's SuperHero API**, que fornece um arquivo JSON completo com informações detalhadas sobre centenas de personagens.
+Os dados vêm de um **catálogo próprio**, elaborado pelos autores: o arquivo JSON reúne os personagens do Multiverso Nordex com descrições, imagens, aparência, vínculos e atributos de poder. A estrutura dos campos (id, name, powerstats, appearance, biography, work, connections) foi inspirada na [Akabab's SuperHero API](https://github.com/akabab/superhero-api), mas o conteúdo é autoral.
 
--   **Endpoint utilizado:** `https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/all.json`
+-   **Endpoint utilizado:** `https://cdn.jsdelivr.net/gh/GustavoFelicianoBritto/NordexMultiversoDP@v1.0.2/api/all.json`
+-   **Repositório do catálogo:** https://github.com/GustavoFelicianoBritto/NordexMultiversoDP
+-   **Versão do catálogo:** tag `v1.0.2` (onze personagens)
 
 ---
 
@@ -46,6 +50,28 @@ Para obter os dados dos heróis, utilizei a **Akabab's SuperHero API**, que forn
 Você pode acessar e testar a versão ao vivo do projeto através do link abaixo:
 
 **>> [CLIQUE AQUI PARA ACESSAR O PROJETO](https://herodex-html-js-vue-vuetify.onrender.com/) <<**
+
+---
+
+## 📄 Documentação de Requisitos (ERS)
+
+O documento de **Especificação dos Requisitos de Software (ERS)** do projeto está disponível na pasta [`docs/`](docs/):
+
+**>> [ERS-Nordex-Universe-v1.0.docx](docs/ERS-Nordex-Universe-v1.0.docx) <<**
+
+O documento segue o modelo de ERS (RUP / IEEE 830) proposto na disciplina de Engenharia de Software e descreve, a partir do código-fonte deste repositório:
+
+| Seção | Conteúdo |
+| --- | --- |
+| Capa e histórico de revisão | Identificação do projeto, integrantes e versão do documento |
+| 1. Introdução | Finalidade, escopo, definições e siglas, referências e visão geral |
+| 2. Descrição Geral | Perspectiva do produto, problema resolvido, público-alvo, funcionalidades, restrições, dependências e ambiente |
+| 3. Requisitos Específicos | 17 requisitos funcionais (RF), 19 requisitos não funcionais (US, CO, DE, SU), 6 restrições de design (CT), componentes adquiridos, interfaces, licenciamento e padrões |
+| 4. Informações de Suporte | Rastreabilidade requisito → código, casos de uso, riscos e limitações, conformidade com o modelo |
+
+Cada requisito possui identificação, descrição, prioridade (Essencial / Importante / Desejável), critério de aceitação e o arquivo do projeto em que está implementado.
+
+> **Aplicação publicada (Render):** https://herodex-html-js-vue-vuetify.onrender.com/
 
 ---
 
